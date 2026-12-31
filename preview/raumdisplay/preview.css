@@ -1,0 +1,15 @@
+.display-preview {
+  width: min(100%, 100dvh * 1280 / 752);
+  margin-inline: auto;
+}
+
+.display-preview-menu { padding-block: 48px; display: grid; gap: 16px; }
+.display-preview-menu__rooms {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 16px;
+  margin-block-start: 16px;
+}
+.display-preview-menu .panel { padding: 20px; }
+.display-preview-menu ul { display: grid; gap: 8px; list-style: none; margin: 16px 0 0; padding: 0; }
+.display-preview-menu .button { width: 100%; }
