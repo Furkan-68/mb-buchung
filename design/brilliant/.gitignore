@@ -1,0 +1,9 @@
+# Brilliant caches, generated files, and machine-local project state.
+/.brilliant/
+/.archive/
+.thumbs/
+.gen/
+.env
+.env.*
+Styles/.gen/
+.brilliant/trash/
